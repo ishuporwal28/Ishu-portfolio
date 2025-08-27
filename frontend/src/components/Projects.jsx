@@ -4,25 +4,25 @@ import { ExternalLink, Github, Award, FileText, TrendingUp } from 'lucide-react'
 const Projects = () => {
   const projects = [
     {
-      title: "B2B Sales Strategy Dashboard",
-      category: "Business Analytics",
-      description: "Comprehensive analysis and strategic recommendations for hotels and restaurants in B2B sales. Created data-driven insights to optimize client acquisition and revenue generation strategies.",
-      technologies: ["Excel", "JMP Software", "Data Analytics", "Market Research"],
+      title: "Research Report on Overview of Hotels and Restaurants in B2B Sales",
+      category: "Business Research",
+      description: "Comprehensive analysis of B2B sales strategies and market dynamics in the hospitality industry. Conducted in-depth research on hotels and restaurants sales processes, identifying key opportunities and challenges in B2B market penetration.",
+      technologies: ["Market Research", "Data Analysis", "B2B Strategy", "Industry Analysis"],
       achievements: [
-        "Identified 40% improvement opportunities in client acquisition",
-        "Developed actionable recommendations for revenue optimization"
+        "Identified 40+ key success factors in hospitality B2B sales",
+        "Developed strategic recommendations for market expansion"
       ],
       icon: <TrendingUp size={24} />,
       status: "Research Complete"
     },
     {
-      title: "Women's Health Sustainability Initiative", 
+      title: "Sustainability in Practice: Women's Menstrual Health Solutions", 
       category: "Social Impact Research",
-      description: "Researched and developed solutions for challenges faced by young girls and women during menstruation. Focused on sustainability practices and accessible healthcare solutions.",
-      technologies: ["Primary Research", "Survey Design", "Data Analysis", "Solution Architecture"],
+      description: "Researched and developed sustainable solutions for challenges faced by young girls and women during menstruation. Focused on creating accessible, environmentally-friendly healthcare solutions and addressing societal barriers.",
+      technologies: ["Primary Research", "Survey Design", "Sustainability Analysis", "Social Impact Assessment"],
       achievements: [
         "Surveyed 200+ participants across demographics",
-        "Proposed 5 sustainable solution frameworks"
+        "Proposed 5 sustainable solution frameworks for menstrual health"
       ],
       icon: <Award size={24} />,
       status: "Published"
@@ -30,8 +30,8 @@ const Projects = () => {
     {
       title: "CRM Optimization Framework",
       category: "Process Improvement", 
-      description: "Designed and implemented customer relationship management processes that improved client retention and streamlined sales operations for B2B software solutions.",
-      technologies: ["CRM Systems", "Process Design", "Automation", "Performance Analytics"],
+      description: "Designed and implemented customer relationship management processes that improved client retention and streamlined sales operations during tenure at Bhash Software Labs.",
+      technologies: ["CRM Systems", "Process Design", "Sales Automation", "Performance Analytics"],
       achievements: [
         "Improved client retention rate by 35%",
         "Reduced sales cycle time by 25%"
@@ -40,13 +40,13 @@ const Projects = () => {
       status: "Implemented"
     },
     {
-      title: "Digital Transformation in Healthcare Accounts",
-      category: "Account Management",
-      description: "Led digital transformation initiatives for hospital accounts at Bajaj Finserv Health, focusing on technology adoption and process modernization.",
-      technologies: ["Digital Strategy", "Stakeholder Management", "Change Management", "Technology Integration"],
+      title: "Inside Sales Excellence Framework",
+      category: "Sales Strategy",
+      description: "Developing comprehensive inside sales strategies at Bione Ventures, focusing on lead generation, client acquisition, and revenue optimization for B2B markets.",
+      technologies: ["Sales Strategy", "Lead Generation", "Client Acquisition", "Revenue Optimization"],
       achievements: [
-        "Successfully onboarded 15+ healthcare institutions",
-        "Achieved 95% client satisfaction rate"
+        "Implementing data-driven sales approaches",
+        "Building scalable client acquisition processes"
       ],
       icon: <ExternalLink size={24} />,
       status: "Ongoing"

@@ -5,20 +5,20 @@ const Experience = () => {
   const experiences = [
     {
       title: "Inside Sales Executive",
-      company: "Bione Ventures",
+      company: "BIONE VENTURES",
       period: "Current Role",
-      location: "India",
+      location: "Bangalore, India",
       type: "Full-time",
       responsibilities: [
-        "Lead generation and prospecting for B2B software solutions",
-        "Client relationship management and sales pipeline development",
-        "Cold calling and outbound sales activities to drive revenue growth",
-        "Account management and client retention strategies",
-        "Sales performance tracking and KPI optimization"
+        "Consultative selling for genetic and microbiome testing services to B2C customers",
+        "Customer relationship management and personalized health solution recommendations",
+        "Sales target achievement through proactive outreach and effective sales strategies",
+        "Product knowledge development for health and wellness testing services",
+        "Customer education on genetic insights and lifestyle optimization benefits"
       ],
       achievements: [
-        "Successfully managing sales pipeline and driving business growth",
-        "Building strong client relationships in competitive market"
+        "Driving B2C sales growth in health tech sector",
+        "Building strong customer relationships in wellness market"
       ]
     },
     {

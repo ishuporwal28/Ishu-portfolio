@@ -4,9 +4,9 @@ import { Briefcase, GraduationCap, Users, TrendingUp } from 'lucide-react';
 const About = () => {
   const highlights = [
     {
-      icon: <GraduationCap size={28} />,
-      title: "Educational Background",
-      description: "MBA from LM Thapar, BBA from Mount Carmel College"
+      icon: <Users size={28} />,
+      title: "Customer-Focused Approach",
+      description: "Building lasting relationships through personalized solutions"
     },
     {
       icon: <Briefcase size={28} />,

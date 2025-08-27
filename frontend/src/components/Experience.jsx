@@ -72,7 +72,7 @@ const Experience = () => {
       ],
       achievements: [
         "Contributed to 15% increase in quarterly sales pipeline",
-        "Established relationships with 50+ potential clients"
+        "Established relationships with 30+ potential clients"
       ]
     },
     {

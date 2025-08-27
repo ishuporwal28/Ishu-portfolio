@@ -220,9 +220,18 @@ const Contact = () => {
                 </div>
               </div>
 
-              <button type="submit" className="btn-primary btn-submit">
-                <Send size={18} />
-                Send Message
+              <button type="submit" className="btn-primary btn-submit" disabled={isSubmitting}>
+                {isSubmitting ? (
+                  <>
+                    <div className="loading-spinner"></div>
+                    <span>Sending...</span>
+                  </>
+                ) : (
+                  <>
+                    <Send size={18} />
+                    <span>Send Message</span>
+                  </>
+                )}
               </button>
             </form>
           </div>

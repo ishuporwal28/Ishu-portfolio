@@ -40,11 +40,11 @@ const Skills = () => {
       category: "Communication & Analytics",
       icon: <BarChart3 size={32} />,
       skills: [
-        { name: "Client Relationship Management", level: 93 },
-        { name: "Marketing Analytics", level: 80 },
-        { name: "Problem Solving", level: 88 },
-        { name: "Interpersonal Skills", level: 95 },
-        { name: "Presentation Skills", level: 87 }
+        "Client Relationship Management",
+        "Marketing Analytics",
+        "Problem Solving",
+        "Interpersonal Skills", 
+        "Presentation Skills"
       ]
     }
   ];

@@ -1,26 +1,69 @@
 import React from 'react';
-import { ChevronDown } from 'lucide-react';
+import { ChevronDown, ArrowRight, Briefcase, TrendingUp } from 'lucide-react';
 
 const Hero = () => {
   return (
     <section className="hero-section">
       <div className="hero-background">
-        <div className="hero-overlay"></div>
+        <div className="hero-gradient-overlay"></div>
+        <div className="hero-pattern"></div>
       </div>
+      
       <div className="hero-content">
-        <div className="hero-title">ISHU PORWAL N</div>
-        <div className="hero-subtitle">MBA • Business Development • Key Account Manager</div>
+        <div className="hero-badge">
+          <span className="hero-badge-text">MBA • BUSINESS PROFESSIONAL</span>
+        </div>
+        
+        <div className="hero-title-wrapper">
+          <div className="hero-title">ISHU</div>
+          <div className="hero-title hero-title-accent">PORWAL N</div>
+        </div>
+        
+        <div className="hero-subtitle">
+          <div className="hero-role-tag">
+            <Briefcase size={20} />
+            <span>Inside Sales Executive at Bione Ventures</span>
+          </div>
+          <div className="hero-speciality">
+            <TrendingUp size={20} />
+            <span>B2B Sales • Account Management • Business Development</span>
+          </div>
+        </div>
+        
         <p className="hero-description">
-          Innovative, people-focused professional with expertise in B2B sales, 
-          client relationship management, and team leadership. Transforming business 
-          challenges into growth opportunities.
+          Innovative MBA professional transforming business challenges into growth opportunities 
+          through strategic relationships and data-driven solutions. Currently driving sales excellence 
+          at Bione Ventures with expertise in client acquisition and account management.
         </p>
+        
         <div className="hero-actions">
-          <button className="btn-primary">View My Work</button>
-          <button className="btn-secondary">Contact Me</button>
+          <button className="btn-primary btn-hero">
+            <span>View My Work</span>
+            <ArrowRight size={18} />
+          </button>
+          <button className="btn-secondary btn-hero">
+            <span>Get In Touch</span>
+          </button>
+        </div>
+        
+        <div className="hero-stats">
+          <div className="hero-stat">
+            <div className="hero-stat-number">MBA</div>
+            <div className="hero-stat-label">Graduate</div>
+          </div>
+          <div className="hero-stat">
+            <div className="hero-stat-number">6+</div>
+            <div className="hero-stat-label">Months Exp</div>
+          </div>
+          <div className="hero-stat">
+            <div className="hero-stat-number">B2B</div>
+            <div className="hero-stat-label">Sales Expert</div>
+          </div>
         </div>
       </div>
+      
       <div className="scroll-indicator">
+        <div className="scroll-text">SCROLL TO EXPLORE</div>
         <ChevronDown size={24} className="animate-bounce" />
       </div>
     </section>

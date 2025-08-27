@@ -5,23 +5,23 @@ const About = () => {
   const highlights = [
     {
       icon: <GraduationCap size={28} />,
-      title: "MBA Graduate",
-      description: "LM Thapar School of Management, CGPA 7.88"
+      title: "Educational Background",
+      description: "MBA from LM Thapar, BBA from Mount Carmel College"
     },
     {
       icon: <Briefcase size={28} />,
       title: "6+ Months Experience",
-      description: "Business Development & Sales"
+      description: "Inside Sales & Customer Relationship Management"
     },
     {
       icon: <Users size={28} />,
-      title: "Team Leadership",
-      description: "Successfully managed cross-functional teams"
+      title: "Communication Skills",
+      description: "Strong interpersonal and client engagement abilities"
     },
     {
       icon: <TrendingUp size={28} />,
-      title: "B2B Sales Expert",
-      description: "Proven track record in client acquisition"
+      title: "Sales Professional",
+      description: "Proven track record in B2C health tech sales"
     }
   ];
 

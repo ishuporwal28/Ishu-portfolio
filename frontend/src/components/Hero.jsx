@@ -26,7 +26,7 @@ const Hero = () => {
           </div>
           <div className="hero-speciality">
             <TrendingUp size={20} />
-            <span>B2B Sales • Account Management • Business Development</span>
+            <span>B2C Sales • Health Tech • Customer Relationship Management</span>
           </div>
         </div>
         

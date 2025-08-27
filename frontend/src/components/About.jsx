@@ -38,13 +38,13 @@ const About = () => {
             <h3 className="heading-4 mb-6">Driving Business Growth Through Strategic Relationships</h3>
             <p className="body-large mb-6">
               I'm an innovative and people-focused MBA professional with a passion for creating 
-              strategic solutions that drive business growth. My educational journey includes an MBA 
-              from LM Thapar School of Management and BBA from Mount Carmel College, Bangalore.
+              strategic solutions that drive business growth. My expertise spans across consultative 
+              selling, customer relationship management, and health tech solutions.
             </p>
             <p className="body-medium mb-6">
               Currently serving as Inside Sales Executive at BIONE VENTURES, Bangalore, specializing 
-              in B2C sales for genetic and microbiome testing services. My expertise spans across 
-              consultative selling, customer relationship management, and health tech solutions.
+              in B2C sales for genetic and microbiome testing services. I bring a unique combination 
+              of academic knowledge and practical sales expertise to every customer interaction.
             </p>
             <p className="body-medium">
               I'm enthusiastic about leveraging my skills in customer engagement, product knowledge, 

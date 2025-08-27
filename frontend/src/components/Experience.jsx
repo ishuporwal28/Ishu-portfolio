@@ -79,7 +79,7 @@ const Experience = () => {
       title: "Human Resource Intern",
       company: "Brilliant Computer Institute",
       period: "December 2022 - January 2023",
-      location: "India",
+      location: "Bangalore, India",
       type: "Internship",
       responsibilities: [
         "Attendance Management system optimization",

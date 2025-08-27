@@ -100,12 +100,12 @@ const Footer = () => {
           <div className="footer-section">
             <h4 className="footer-section-title">Current Role</h4>
             <div className="current-role">
-              <p className="role-title">Key Account Manager</p>
-              <p className="role-company">Bajaj Finserv Health</p>
-              <p className="role-period">January 2025 - Present</p>
+              <p className="role-title">Inside Sales Executive</p>
+              <p className="role-company">Bione Ventures</p>
+              <p className="role-period">Current Position</p>
               <p className="role-description">
-                Leading strategic account management and business development initiatives 
-                in the healthcare sector.
+                Leading inside sales initiatives and driving business growth through strategic 
+                client acquisition and B2B sales excellence.
               </p>
             </div>
           </div>

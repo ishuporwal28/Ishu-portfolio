@@ -42,7 +42,7 @@
 body {
   font-family: 'Inter', Arial, sans-serif;
   background-color: var(--bg-page);
-  color: var(--text-white);
+  color: var(--text-primary);
   margin: 0;
   padding: 0;
   line-height: 1.6;

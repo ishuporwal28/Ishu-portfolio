@@ -29,11 +29,11 @@ const Skills = () => {
       category: "Leadership & Management",
       icon: <Users size={32} />,
       skills: [
-        { name: "Team Leadership", level: 90 },
-        { name: "Stakeholder Management", level: 88 },
-        { name: "Performance Tracking", level: 85 },
-        { name: "Talent Acquisition", level: 82 },
-        { name: "Project Management", level: 85 }
+        "Team Leadership",
+        "Stakeholder Management",
+        "Performance Tracking", 
+        "Talent Acquisition",
+        "Project Management"
       ]
     },
     {

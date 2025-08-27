@@ -100,7 +100,7 @@ const Contact = () => {
             <div className="availability-info">
               <h4 className="heading-5 mb-16">Current Availability</h4>
               <p className="body-small">
-                Currently serving as Key Account Manager at Bajaj Finserv Health. 
+                Currently serving as Inside Sales Executive at BIONE VENTURES, Bangalore. 
                 Open to discussing future opportunities and consultancy projects.
               </p>
             </div>

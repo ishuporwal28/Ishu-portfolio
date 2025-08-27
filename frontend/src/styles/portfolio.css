@@ -1365,6 +1365,245 @@ body {
   }
 }
 
+/* WhatsApp Plugin Styles */
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 30px;
+  right: 30px;
+  z-index: 1000;
+}
+
+.whatsapp-button {
+  width: 100%;
+  height: 100%;
+  background: #25d366;
+  color: white;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: visible;
+}
+
+.whatsapp-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+}
+
+.whatsapp-pulse {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #25d366;
+  opacity: 0.7;
+  animation: whatsapp-pulse 2s infinite;
+}
+
+@keyframes whatsapp-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}
+
+.whatsapp-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  backdrop-filter: blur(2px);
+}
+
+.whatsapp-popup {
+  position: fixed;
+  bottom: 100px;
+  right: 30px;
+  width: 350px;
+  max-height: 500px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  z-index: 1001;
+  overflow: hidden;
+  animation: whatsapp-slide-up 0.3s ease-out;
+}
+
+@keyframes whatsapp-slide-up {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.whatsapp-header {
+  background: #128c7e;
+  color: white;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.whatsapp-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.whatsapp-avatar {
+  position: relative;
+  width: 40px;
+  height: 40px;
+}
+
+.whatsapp-avatar-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+}
+
+.whatsapp-online-indicator {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 12px;
+  height: 12px;
+  background: #25d366;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.whatsapp-info {
+  flex: 1;
+}
+
+.whatsapp-name {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+}
+
+.whatsapp-status {
+  margin: 0;
+  font-size: 0.8rem;
+  opacity: 0.9;
+  color: white;
+}
+
+.whatsapp-close {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.whatsapp-close:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.whatsapp-body {
+  padding: 16px;
+  max-height: 300px;
+  overflow-y: auto;
+  background: #ece5dd;
+}
+
+.whatsapp-message {
+  margin-bottom: 12px;
+}
+
+.message-bubble {
+  max-width: 80%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.message-bubble.received {
+  background: white;
+  margin-right: auto;
+  border-bottom-left-radius: 2px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.message-bubble p {
+  margin: 0;
+  color: #333;
+}
+
+.whatsapp-footer {
+  padding: 16px;
+  background: #f0f2f5;
+  border-top: 1px solid #e0e0e0;
+}
+
+.whatsapp-start-chat {
+  width: 100%;
+  background: #25d366;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background 0.2s ease;
+}
+
+.whatsapp-start-chat:hover {
+  background: #128c7e;
+}
+
+/* Mobile Responsive for WhatsApp Plugin */
+@media (max-width: 767px) {
+  .whatsapp-popup {
+    right: 15px;
+    bottom: 90px;
+    width: calc(100vw - 30px);
+    max-width: 320px;
+  }
+  
+  .whatsapp-float {
+    bottom: 20px;
+    right: 20px;
+    width: 55px;
+    height: 55px;
+  }
+}
+
 /* Education Section */
 .education-section {
   background: var(--bg-page);

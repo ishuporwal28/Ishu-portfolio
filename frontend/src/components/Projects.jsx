@@ -54,6 +54,11 @@ const Projects = () => {
       name: "ChatGPT & AI Hacks with MS Office",
       provider: "Skill Nation",
       category: "Productivity"
+    },
+    {
+      name: "Generative Mastermind Completion",
+      provider: "Outskill",
+      category: "AI & Innovation"
     }
   ];
 

@@ -1643,6 +1643,19 @@ body {
     padding-right: 0;
   }
 
+  .about-right-section {
+    gap: 32px;
+  }
+
+  .profile-photo-container {
+    padding: 32px 24px;
+  }
+
+  .profile-photo {
+    width: 150px;
+    height: 150px;
+  }
+
   .highlights-grid {
     grid-template-columns: 1fr;
   }

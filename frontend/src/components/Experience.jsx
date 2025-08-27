@@ -4,6 +4,24 @@ import { MapPin, Calendar, Briefcase } from 'lucide-react';
 const Experience = () => {
   const experiences = [
     {
+      title: "Inside Sales Executive",
+      company: "Bione Ventures",
+      period: "Current Role",
+      location: "India",
+      type: "Full-time",
+      responsibilities: [
+        "Lead generation and prospecting for B2B software solutions",
+        "Client relationship management and sales pipeline development",
+        "Cold calling and outbound sales activities to drive revenue growth",
+        "Account management and client retention strategies",
+        "Sales performance tracking and KPI optimization"
+      ],
+      achievements: [
+        "Successfully managing sales pipeline and driving business growth",
+        "Building strong client relationships in competitive market"
+      ]
+    },
+    {
       title: "Key Account Manager",
       company: "Bajaj Finserv Health",
       period: "January 2025 - June 2025",
@@ -41,7 +59,7 @@ const Experience = () => {
     },
     {
       title: "B2B Sales Intern",
-      company: "Corporate Partner",
+      company: "Dabur India Limited",
       period: "May 2023 - July 2023",
       location: "India",
       type: "Internship",
@@ -59,7 +77,7 @@ const Experience = () => {
     },
     {
       title: "Human Resource Intern",
-      company: "Dabur India Limited",
+      company: "Brilliant Computer Institute",
       period: "December 2022 - January 2023",
       location: "India",
       type: "Internship",

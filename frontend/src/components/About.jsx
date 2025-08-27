@@ -10,8 +10,8 @@ const About = () => {
     },
     {
       icon: <Briefcase size={28} />,
-      title: "3+ Years Experience",
-      description: "Business Development & Account Management"
+      title: "6+ Months Experience",
+      description: "Business Development & Sales"
     },
     {
       icon: <Users size={28} />,

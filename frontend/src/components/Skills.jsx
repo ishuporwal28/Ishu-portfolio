@@ -7,11 +7,11 @@ const Skills = () => {
       category: "Technical Skills",
       icon: <Code size={32} />,
       skills: [
-        { name: "MS Office Suite", level: 95 },
-        { name: "MS Excel (Advanced)", level: 90 },
-        { name: "JMP Software", level: 85 },
-        { name: "CRM Systems", level: 88 },
-        { name: "AI Tools (ChatGPT)", level: 80 }
+        "MS Office Suite",
+        "MS Excel (Advanced)",
+        "JMP Software", 
+        "CRM Systems",
+        "AI Tools (ChatGPT)"
       ]
     },
     {

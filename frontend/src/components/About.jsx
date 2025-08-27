@@ -1,0 +1,73 @@
+import React from 'react';
+import { Briefcase, GraduationCap, Users, TrendingUp } from 'lucide-react';
+
+const About = () => {
+  const highlights = [
+    {
+      icon: <GraduationCap size={28} />,
+      title: "MBA Graduate",
+      description: "LM Thapar School of Management, CGPA 7.88"
+    },
+    {
+      icon: <Briefcase size={28} />,
+      title: "3+ Years Experience",
+      description: "Business Development & Account Management"
+    },
+    {
+      icon: <Users size={28} />,
+      title: "Team Leadership",
+      description: "Successfully managed cross-functional teams"
+    },
+    {
+      icon: <TrendingUp size={28} />,
+      title: "B2B Sales Expert",
+      description: "Proven track record in client acquisition"
+    }
+  ];
+
+  return (
+    <section className="about-section">
+      <div className="container">
+        <div className="section-header">
+          <h2 className="heading-2">About Me</h2>
+          <div className="section-divider"></div>
+        </div>
+        
+        <div className="about-grid">
+          <div className="about-content">
+            <h3 className="heading-4 mb-6">Driving Business Growth Through Strategic Relationships</h3>
+            <p className="body-large mb-6">
+              I'm an innovative and people-focused MBA professional with a passion for creating 
+              strategic solutions that drive business growth. My expertise spans across business 
+              development, human resources, and key account management.
+            </p>
+            <p className="body-medium mb-6">
+              With experience at leading companies like Bajaj Finserv Health and Dabur India Limited, 
+              I bring a unique combination of academic knowledge and real-world expertise. My approach 
+              focuses on building lasting client relationships and fostering collaborative team environments.
+            </p>
+            <p className="body-medium">
+              I'm enthusiastic about leveraging my skills in client prospecting, B2B conversions, 
+              and stakeholder management to contribute to organizational success and drive meaningful 
+              business outcomes.
+            </p>
+          </div>
+          
+          <div className="highlights-grid">
+            {highlights.map((highlight, index) => (
+              <div key={index} className="highlight-card">
+                <div className="highlight-icon">
+                  {highlight.icon}
+                </div>
+                <h4 className="highlight-title">{highlight.title}</h4>
+                <p className="highlight-description">{highlight.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default About;

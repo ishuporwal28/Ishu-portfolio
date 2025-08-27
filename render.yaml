@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: ishu-portfolio-api
+    env: python
+    buildCommand: "cd backend && pip install -r requirements.txt"
+    startCommand: "cd backend && uvicorn server:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: MONGO_URL
+        value: "mongodb+srv://ishupor:ishuporwal2025@cluster0.mongodb.net/ishu_portfolio?retryWrites=true&w=majority"
+      - key: DB_NAME
+        value: "ishu_portfolio"
+      - key: PYTHON_VERSION
+        value: "3.11.0"

@@ -4,6 +4,7 @@ import "./styles/portfolio.css";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import About from "./components/About";
+import Education from "./components/Education";
 import Skills from "./components/Skills";
 import Experience from "./components/Experience";
 import Projects from "./components/Projects";
@@ -20,6 +21,9 @@ function App() {
         </section>
         <section id="about">
           <About />
+        </section>
+        <section id="education">
+          <Education />
         </section>
         <section id="skills">
           <Skills />

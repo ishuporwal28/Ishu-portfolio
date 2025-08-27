@@ -26,30 +26,6 @@ const Projects = () => {
       ],
       icon: <Award size={24} />,
       status: "Published"
-    },
-    {
-      title: "CRM Optimization Framework",
-      category: "Process Improvement", 
-      description: "Designed and implemented customer relationship management processes that improved client retention and streamlined sales operations during tenure at Bhash Software Labs.",
-      technologies: ["CRM Systems", "Process Design", "Sales Automation", "Performance Analytics"],
-      achievements: [
-        "Improved client retention rate by 35%",
-        "Reduced sales cycle time by 25%"
-      ],
-      icon: <FileText size={24} />,
-      status: "Implemented"
-    },
-    {
-      title: "Inside Sales Excellence Framework",
-      category: "Sales Strategy",
-      description: "Developing comprehensive inside sales strategies at Bione Ventures, focusing on lead generation, client acquisition, and revenue optimization for B2B markets.",
-      technologies: ["Sales Strategy", "Lead Generation", "Client Acquisition", "Revenue Optimization"],
-      achievements: [
-        "Implementing data-driven sales approaches",
-        "Building scalable client acquisition processes"
-      ],
-      icon: <ExternalLink size={24} />,
-      status: "Ongoing"
     }
   ];
 

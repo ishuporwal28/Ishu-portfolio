@@ -1,0 +1,19 @@
+{
+  "name": "ishu-portfolio",
+  "version": "1.0.0",
+  "description": "Professional Portfolio Website for Ishu Porwal N - MBA Professional",
+  "main": "index.js",
+  "scripts": {
+    "build": "cd frontend && yarn build",
+    "start": "cd backend && python server.py",
+    "dev": "concurrently \"cd frontend && yarn start\" \"cd backend && uvicorn server:app --reload\"",
+    "install-deps": "cd frontend && yarn install && cd ../backend && pip install -r requirements.txt"
+  },
+  "keywords": ["portfolio", "react", "fastapi", "mongodb", "business", "mba"],
+  "author": "Ishu Porwal N",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}

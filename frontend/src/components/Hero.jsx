@@ -56,8 +56,8 @@ const Hero = () => {
             <div className="hero-stat-label">Months Exp</div>
           </div>
           <div className="hero-stat">
-            <div className="hero-stat-number">B2C</div>
-            <div className="hero-stat-label">Sales Pro</div>
+            <div className="hero-stat-number">5+</div>
+            <div className="hero-stat-label">Certifications</div>
           </div>
         </div>
       </div>

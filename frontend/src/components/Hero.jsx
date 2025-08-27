@@ -31,9 +31,9 @@ const Hero = () => {
         </div>
         
         <p className="hero-description">
-          Innovative MBA professional transforming business challenges into growth opportunities 
-          through strategic relationships and data-driven solutions. Currently driving sales excellence 
-          at Bione Ventures with expertise in client acquisition and account management.
+          Innovative MBA professional transforming customer experiences through personalized health solutions 
+          and genetic insights. Currently driving B2C sales excellence at BIONE VENTURES, Bangalore, with 
+          expertise in consultative selling and customer relationship management in the health tech sector.
         </p>
         
         <div className="hero-actions">

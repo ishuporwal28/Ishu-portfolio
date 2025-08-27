@@ -18,11 +18,11 @@ const Skills = () => {
       category: "Business Development",
       icon: <Target size={32} />,
       skills: [
-        { name: "Client Prospecting", level: 92 },
-        { name: "B2B Sales", level: 90 },
-        { name: "Account Management", level: 88 },
-        { name: "Cold Calling", level: 85 },
-        { name: "Revenue Generation", level: 87 }
+        "Client Prospecting",
+        "B2B Sales",
+        "Account Management", 
+        "Cold Calling",
+        "Revenue Generation"
       ]
     },
     {

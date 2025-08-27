@@ -11,6 +11,7 @@ import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import WhatsAppPlugin from "./components/WhatsAppPlugin";
+import { Toaster } from "./components/ui/toaster";
 
 function App() {
   return (
@@ -41,6 +42,7 @@ function App() {
       </main>
       <Footer />
       <WhatsAppPlugin />
+      <Toaster />
     </div>
   );
 }

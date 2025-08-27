@@ -61,7 +61,7 @@ const Experience = () => {
       title: "B2B Sales Intern",
       company: "Dabur India Limited",
       period: "May 2023 - July 2023",
-      location: "India",
+      location: "Delhi, India",
       type: "Internship",
       responsibilities: [
         "Client Prospecting and database development",

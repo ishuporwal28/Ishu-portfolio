@@ -25,7 +25,7 @@ const Experience = () => {
       title: "Key Account Manager",
       company: "Bajaj Finserv Health",
       period: "January 2025 - June 2025",
-      location: "India",
+      location: "Bangalore, India",
       type: "Full-time",
       responsibilities: [
         "Hospital Account Management and strategic partnership development",

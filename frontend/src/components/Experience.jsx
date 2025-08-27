@@ -43,7 +43,7 @@ const Experience = () => {
       title: "Business Development Trainee",
       company: "Bhash Software Labs",
       period: "November 2024 - December 2024",
-      location: "India",
+      location: "Bangalore, India",
       type: "Trainee",
       responsibilities: [
         "Cold Calling and lead generation for B2B software solutions",

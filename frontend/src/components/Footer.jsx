@@ -27,7 +27,7 @@ const Footer = () => {
     {
       icon: <Linkedin size={18} />,
       name: 'LinkedIn Profile',
-      href: 'https://linkedin.com/in/ishu-porwal-n'
+      href: 'https://www.linkedin.com/in/ishu-porwal-n-983618248'
     }
   ];
 

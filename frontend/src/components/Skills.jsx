@@ -11,9 +11,7 @@ const Skills = () => {
         "MS Excel (Advanced)",
         "JMP Software", 
         "CRM Systems",
-        "AI Tools (ChatGPT)",
-        "React.js Development",
-        "Canvas API"
+        "AI Tools (ChatGPT)"
       ]
     },
     {

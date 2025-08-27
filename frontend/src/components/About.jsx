@@ -53,16 +53,30 @@ const About = () => {
             </p>
           </div>
           
-          <div className="highlights-grid">
-            {highlights.map((highlight, index) => (
-              <div key={index} className="highlight-card">
-                <div className="highlight-icon">
-                  {highlight.icon}
-                </div>
-                <h4 className="highlight-title">{highlight.title}</h4>
-                <p className="highlight-description">{highlight.description}</p>
+          <div className="about-right-section">
+            <div className="profile-photo-container">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_dev-showcase-343/artifacts/p5pphnmb_1000021348.jpeg" 
+                alt="Ishu Porwal N - Professional Photo" 
+                className="profile-photo"
+              />
+              <div className="photo-caption">
+                <h4 className="photo-name">Ishu Porwal N</h4>
+                <p className="photo-title">MBA • Inside Sales Executive</p>
               </div>
-            ))}
+            </div>
+            
+            <div className="highlights-grid">
+              {highlights.map((highlight, index) => (
+                <div key={index} className="highlight-card">
+                  <div className="highlight-icon">
+                    {highlight.icon}
+                  </div>
+                  <h4 className="highlight-title">{highlight.title}</h4>
+                  <p className="highlight-description">{highlight.description}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </div>

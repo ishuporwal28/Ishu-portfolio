@@ -37,12 +37,12 @@ const Education = () => {
       location: "Tirupur, Tamil Nadu",
       period: "2017 - 2019",
       grade: "Senior Secondary: 79.8%",
-      specialization: "Science Stream",
+      specialization: "Commerce Stream",
       icon: <Award size={32} />,
       highlights: [
         "Secondary (2017): CGPA 8.2",
         "Senior Secondary (2019): 79.8%",
-        "Strong foundation in analytical thinking"
+        "Strong foundation in business and commerce fundamentals"
       ]
     }
   ];

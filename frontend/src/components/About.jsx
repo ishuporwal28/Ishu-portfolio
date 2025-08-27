@@ -20,8 +20,8 @@ const About = () => {
     },
     {
       icon: <TrendingUp size={28} />,
-      title: "Sales Professional",
-      description: "Proven track record in B2C health tech sales"
+      title: "Technical Skills", 
+      description: "MS Office, Excel, CRM Systems & AI Tools"
     }
   ];
 

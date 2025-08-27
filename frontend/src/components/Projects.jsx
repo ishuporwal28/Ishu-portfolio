@@ -4,6 +4,20 @@ import { ExternalLink, Github, Award, FileText, TrendingUp } from 'lucide-react'
 const Projects = () => {
   const projects = [
     {
+      title: "FusionForge AI – All-in-One Creative Generator",
+      category: "AI Development",
+      description: "Designed and built an AI-powered web application that generates images, music (Hindi/English), and short videos from text prompts. Features integrated media-mixing functionality to combine generated assets into ready-to-share reels.",
+      technologies: ["React.js", "Canvas API", "AI APIs Integration", "Media Processing", "Stability AI", "Suno AI", "Luma AI"],
+      achievements: [
+        "Built comprehensive AI content generation platform",
+        "Implemented media-mixing functionality for seamless asset combination",
+        "Designed mobile-responsive modern interface with download-ready assets",
+        "Structured architecture for future AI API integrations"
+      ],
+      icon: <ExternalLink size={24} />,
+      status: "Ongoing"
+    },
+    {
       title: "Research Report on Overview of Hotels and Restaurants in B2B Sales",
       category: "Business Research",
       description: "Comprehensive analysis of B2B sales strategies and market dynamics in the hospitality industry. Conducted in-depth research on hotels and restaurants sales processes, identifying key opportunities and challenges in B2B market penetration.",

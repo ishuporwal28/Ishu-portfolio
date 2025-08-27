@@ -57,17 +57,17 @@ const WhatsAppPlugin = () => {
           <div className="whatsapp-body">
             <div className="whatsapp-message">
               <div className="message-bubble received">
-                <p>👋 Hi there! Thanks for visiting my portfolio.</p>
+                <p>👋 Hi! Thanks for visiting my portfolio.</p>
               </div>
             </div>
             <div className="whatsapp-message">
               <div className="message-bubble received">
-                <p>I'm Ishu, an MBA professional specializing in inside sales and customer relationship management. Whether you're looking for business development expertise, sales consultation, or want to explore collaboration opportunities, I'd love to connect with you!</p>
+                <p>I'm Ishu, MBA professional specializing in sales and business development. Let's connect!</p>
               </div>
             </div>
             <div className="whatsapp-message">
               <div className="message-bubble received">
-                <p>Click below to start our conversation on WhatsApp 📱</p>
+                <p>Click below to chat on WhatsApp 📱</p>
               </div>
             </div>
           </div>

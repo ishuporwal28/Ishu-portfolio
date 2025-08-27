@@ -20,8 +20,8 @@ const About = () => {
     },
     {
       icon: <TrendingUp size={28} />,
-      title: "Technical Skills", 
-      description: "MS Office, Excel, CRM Systems & AI Tools"
+      title: "Technical & AI Skills", 
+      description: "MS Office, React.js, AI Tools & Creative Technology"
     }
   ];
 

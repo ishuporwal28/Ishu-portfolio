@@ -75,14 +75,7 @@ const Skills = () => {
                 {category.skills.map((skill, skillIndex) => (
                   <div key={skillIndex} className="skill-item">
                     <div className="skill-info">
-                      <span className="skill-name">{skill.name}</span>
-                      <span className="skill-percentage">{skill.level}%</span>
-                    </div>
-                    <div className="skill-progress">
-                      <div 
-                        className="skill-progress-bar"
-                        style={{ width: `${skill.level}%` }}
-                      ></div>
+                      <span className="skill-name">{skill}</span>
                     </div>
                   </div>
                 ))}

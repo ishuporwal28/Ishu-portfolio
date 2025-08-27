@@ -51,8 +51,8 @@ const Contact = () => {
     {
       icon: <Linkedin size={24} />,
       title: "LinkedIn",
-      value: "Connect with me professionally",
-      link: "https://www.linkedin.com/in/ishu-porwal-n"
+      value: "linkedin.com/in/ishu-porwal-n",
+      link: "https://linkedin.com/in/ishu-porwal-n"
     }
   ];
 

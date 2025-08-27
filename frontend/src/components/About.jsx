@@ -39,17 +39,17 @@ const About = () => {
             <p className="body-large mb-6">
               I'm an innovative and people-focused MBA professional with a passion for creating 
               strategic solutions that drive business growth. My expertise spans across business 
-              development, human resources, and key account management.
+              development, inside sales, and client relationship management.
             </p>
             <p className="body-medium mb-6">
-              With experience at leading companies like Bajaj Finserv Health and Dabur India Limited, 
-              I bring a unique combination of academic knowledge and real-world expertise. My approach 
-              focuses on building lasting client relationships and fostering collaborative team environments.
+              Currently serving as Inside Sales Executive at Bione Ventures, with previous experience 
+              at leading companies like Bajaj Finserv Health and Dabur India Limited. I bring a unique 
+              combination of academic knowledge and practical sales expertise to every role.
             </p>
             <p className="body-medium">
               I'm enthusiastic about leveraging my skills in client prospecting, B2B conversions, 
-              and stakeholder management to contribute to organizational success and drive meaningful 
-              business outcomes.
+              and account management to contribute to organizational success and drive meaningful 
+              business outcomes through strategic relationship building.
             </p>
           </div>
           

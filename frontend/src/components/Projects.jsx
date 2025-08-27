@@ -15,7 +15,7 @@ const Projects = () => {
         "Structured architecture for future AI API integrations"
       ],
       icon: <ExternalLink size={24} />,
-      status: "Ongoing"
+      status: "Completed"
     },
     {
       title: "Research Report on Overview of Hotels and Restaurants in B2B Sales",

@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
-import { Mail, Phone, Linkedin, MapPin, Send, User, MessageSquare } from 'lucide-react';
+import { Mail, Phone, Linkedin, MapPin, Send, User, MessageSquare, CheckCircle, AlertCircle } from 'lucide-react';
+import { useToast } from '../hooks/use-toast';
+import axios from 'axios';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -9,6 +11,12 @@ const Contact = () => {
     message: ''
   });
 
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const { toast } = useToast();
+
+  const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+  const API = `${BACKEND_URL}/api`;
+
   const handleInputChange = (e) => {
     setFormData({
       ...formData,
@@ -16,17 +24,43 @@ const Contact = () => {
     });
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    console.log('Form submitted:', formData);
-    // Mock form submission
-    alert('Thank you for your message! I will get back to you soon.');
-    setFormData({
-      name: '',
-      email: '',
-      subject: '',
-      message: ''
-    });
+    setIsSubmitting(true);
+
+    try {
+      const response = await axios.post(`${API}/contact`, formData);
+      
+      if (response.data.success) {
+        // Show success toast
+        toast({
+          title: "Message Sent Successfully!",
+          description: response.data.message,
+          variant: "default",
+        });
+
+        // Reset form
+        setFormData({
+          name: '',
+          email: '',
+          subject: '',
+          message: ''
+        });
+      }
+    } catch (error) {
+      // Show error toast
+      const errorMessage = error.response?.data?.detail || "Failed to send message. Please try again.";
+      
+      toast({
+        title: "Message Failed",
+        description: errorMessage,
+        variant: "destructive",
+      });
+
+      console.error('Contact form submission error:', error);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const contactInfo = [

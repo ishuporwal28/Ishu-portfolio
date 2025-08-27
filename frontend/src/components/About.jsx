@@ -39,17 +39,17 @@ const About = () => {
             <p className="body-large mb-6">
               I'm an innovative and people-focused MBA professional with a passion for creating 
               strategic solutions that drive business growth. My expertise spans across consultative 
-              selling, customer relationship management, and health tech solutions.
+              selling, customer relationship management, and sales excellence.
             </p>
             <p className="body-medium mb-6">
               Currently serving as Inside Sales Executive at BIONE VENTURES, Bangalore, specializing 
-              in B2C sales for genetic and microbiome testing services. I bring a unique combination 
+              in genetic and microbiome testing services. I bring a unique combination 
               of academic knowledge and practical sales expertise to every customer interaction.
             </p>
             <p className="body-medium">
               I'm enthusiastic about leveraging my skills in customer engagement, product knowledge, 
               and sales strategy to help individuals make informed health and wellness decisions 
-              through personalized genetic insights and lifestyle optimization.
+              through personalized insights and lifestyle optimization.
             </p>
           </div>
           

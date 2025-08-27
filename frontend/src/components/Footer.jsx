@@ -101,11 +101,11 @@ const Footer = () => {
             <h4 className="footer-section-title">Current Role</h4>
             <div className="current-role">
               <p className="role-title">Inside Sales Executive</p>
-              <p className="role-company">Bione Ventures</p>
-              <p className="role-period">Current Position</p>
+              <p className="role-company">BIONE VENTURES</p>
+              <p className="role-period">Current Position • Bangalore</p>
               <p className="role-description">
-                Leading inside sales initiatives and driving business growth through strategic 
-                client acquisition and B2B sales excellence.
+                Leading B2C sales for genetic and microbiome testing services, focusing on 
+                customer education and personalized health solutions.
               </p>
             </div>
           </div>
